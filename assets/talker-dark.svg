@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="230" viewBox="0 0 860 230" role="img" aria-label="Animated cartoon of Marvin in a hard hat, saying: Hey! I'm Marvin. I build the web side of Safety Systems. Laravel, PHP and MySQL by day: portals, shops and training sites. After hours: a Ragnarok Online client for Android, written in Rust. Most of it built with Claude Code. Have a look around below.">
+<title>Marvin says hi</title>
+<style>
+  .l1 { font: 600 19px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #e6edf3; }
+  .l2 { font: 400 19px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #8b949e; }
+  .tag { font: 600 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; fill: #8b949e; letter-spacing: 2px; }
+  .bob { animation: bob 3.2s ease-in-out infinite; transform-origin: 120px 120px; }
+  @keyframes bob { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-4px) rotate(-2deg); } }
+  .caret { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .bob, .caret { animation: none; } }
+</style>
+<defs><clipPath id="c00"><rect x="260" y="89" height="31" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" calcMode="linear" values="0;0;191;191;0;0" keyTimes="0;0.0000;0.0357;0.2344;0.2344;1"/></rect></clipPath><clipPath id="c01"><rect x="260" y="123" height="31" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" calcMode="linear" values="0;0;458;458;0;0" keyTimes="0;0.0451;0.1321;0.2344;0.2344;1"/></rect></clipPath><clipPath id="c10"><rect x="260" y="89" height="31" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" calcMode="linear" values="0;0;354;354;0;0" keyTimes="0;0.2500;0.3170;0.4844;0.4844;1"/></rect></clipPath><clipPath id="c11"><rect x="260" y="123" height="31" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" calcMode="linear" values="0;0;400;400;0;0" keyTimes="0;0.3263;0.4022;0.4844;0.4844;1"/></rect></clipPath><clipPath id="c20"><rect x="260" y="89" height="31" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" calcMode="linear" values="0;0;354;354;0;0" keyTimes="0;0.5000;0.5670;0.7344;0.7344;1"/></rect></clipPath><clipPath id="c21"><rect x="260" y="123" height="31" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" calcMode="linear" values="0;0;423;423;0;0" keyTimes="0;0.5763;0.6567;0.7344;0.7344;1"/></rect></clipPath><clipPath id="c30"><rect x="260" y="89" height="31" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" calcMode="linear" values="0;0;400;400;0;0" keyTimes="0;0.7500;0.8259;0.9844;0.9844;1"/></rect></clipPath><clipPath id="c31"><rect x="260" y="123" height="31" width="0"><animate attributeName="width" dur="16.0s" repeatCount="indefinite" calcMode="linear" values="0;0;296;296;0;0" keyTimes="0;0.8353;0.8911;0.9844;0.9844;1"/></rect></clipPath></defs>
+
+<rect x="1" y="1" width="858" height="228" rx="16" fill="#161b22" stroke="#30363d"/>
+
+<!-- character -->
+<g class="bob">
+  <ellipse cx="120" cy="205" rx="52" ry="8" fill="#30363d" opacity=".6"/>
+  <path d="M62 200 q58 -58 116 0 z" fill="#2f81f7"/>
+  <path d="M104 160 l16 18 l16 -18 z" fill="#161b22"/>
+  <circle cx="120" cy="118" r="46" fill="#f1c7a0"/>
+  <!-- hard hat -->
+  <path d="M70 108 q0 -52 50 -52 q50 0 50 52 z" fill="#f5b301"/>
+  <rect x="62" y="102" width="116" height="10" rx="5" fill="#f5b301"/>
+  <rect x="114" y="58" width="12" height="44" rx="5" fill="#000" opacity=".12"/>
+  <!-- eyes (blink) -->
+  <g fill="#0d1117">
+    <ellipse cx="104" cy="126" rx="4.5" ry="5.5"><animate attributeName="ry" values="5.5;5.5;0.6;5.5" keyTimes="0;0.92;0.96;1" dur="4s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="136" cy="126" rx="4.5" ry="5.5"><animate attributeName="ry" values="5.5;5.5;0.6;5.5" keyTimes="0;0.92;0.96;1" dur="4s" repeatCount="indefinite"/></ellipse>
+  </g>
+  <circle cx="94" cy="140" r="6" fill="#e8806b" opacity=".35"/>
+  <circle cx="146" cy="140" r="6" fill="#e8806b" opacity=".35"/>
+  <!-- mouth: closed smile -->
+  <path d="M110 145 q10 8 20 0" stroke="#0d1117" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- mouth: talking, shown only while typing -->
+  <g opacity="0">
+    <animate attributeName="opacity" dur="16.0s" repeatCount="indefinite" calcMode="discrete" values="1;0;1;0;1;0;1;0" keyTimes="0.0000;0.1321;0.2500;0.4022;0.5000;0.6567;0.7500;0.8911"/>
+    <rect x="106" y="138" width="28" height="18" fill="#f1c7a0"/>
+    <ellipse cx="120" cy="147" rx="8" ry="6" fill="#0d1117">
+      <animate attributeName="ry" values="2;7;3;6;1.5;2" dur="0.45s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+</g>
+
+<!-- speech bubble -->
+<path d="M232 44 h584 a16 16 0 0 1 16 16 v110 a16 16 0 0 1 -16 16 h-584 a16 16 0 0 1 -16 -16 v-46 l-26 -10 l26 -10 v-44 a16 16 0 0 1 16 -16 z"
+      fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="262" y="76" class="tag">MARVIN.SAYS</text>
+<rect x="376" y="66" width="8" height="12" rx="1" fill="#f5b301" class="caret"/>
+<text x="262" y="112" clip-path="url(#c00)" class="l1">Hey! I'm Marvin.</text><text x="262" y="146" clip-path="url(#c01)" class="l2">I build the web side of Safety Systems.</text><text x="262" y="112" clip-path="url(#c10)" class="l1">Laravel, PHP and MySQL by day:</text><text x="262" y="146" clip-path="url(#c11)" class="l2">portals, shops and training sites.</text><text x="262" y="112" clip-path="url(#c20)" class="l1">After hours: a Ragnarok Online</text><text x="262" y="146" clip-path="url(#c21)" class="l2">client for Android, written in Rust.</text><text x="262" y="112" clip-path="url(#c30)" class="l1">Most of it built with Claude Code.</text><text x="262" y="146" clip-path="url(#c31)" class="l2">Have a look around below.</text>
+</svg>
